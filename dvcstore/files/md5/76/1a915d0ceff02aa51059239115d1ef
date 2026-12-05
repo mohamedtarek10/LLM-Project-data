@@ -1,0 +1,12 @@
+{
+  "chunk_size": 2000,
+  "overlap": 500,
+  "embedding_model": "hashing",
+  "llm_model": "gpt-4o-mini",
+  "retriever_k": 4,
+  "score_threshold": 0.01,
+  "documents": 69,
+  "vectors": 108,
+  "dim": 512,
+  "built_at": "2026-12-05T13:20:40+00:00"
+}
